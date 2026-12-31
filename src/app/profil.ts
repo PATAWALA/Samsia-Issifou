@@ -4,10 +4,9 @@ export const profil = {
   nom: "Issifou",
   email: "", // le bouton « Me contacter » s'affiche dès qu'une adresse est renseignée
   whatsapp: "22994357825", // indicatif compris, sans « + » ni espaces
-  accroche: "Vous cherchez un comptable pour votre entreprise ? Parlons-en.",
+  accroche: "Étudiante en comptabilité, prête à vous accompagner à mon niveau.",
   presentation:
-    "Étudiante en comptabilité et finance, je mets mes compétences au service des entreprises : je tiens vos comptes et vous aide à y voir clair dans vos chiffres.",
-  messageWhatsapp:
-    "Bonjour Samsia, je souhaite discuter avec vous de comptabilité. Je cherche un comptable pour mon entreprise.",
-  domaines: ["Tenue des comptes", "Factures et dépenses", "Suivi financier"],
+    "Je débute en comptabilité et finance. En plus de mes études, je souhaite mettre en pratique ce que j'apprends : parlons de votre besoin et voyons comment je peux vous aider.",
+  messageWhatsapp: "Bonjour Samsia, je souhaite discuter avec vous de comptabilité pour mon entreprise.",
+  domaines: ["Comptabilité", "Finance", "En apprentissage"],
 };

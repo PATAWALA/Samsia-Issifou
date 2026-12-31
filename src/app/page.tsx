@@ -17,7 +17,7 @@ export default function Accueil() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Discuter de ma comptabilité
+          Parler de comptabilité
         </a>
         {profil.email && (
           <a className="contact" href={`mailto:${profil.email}`}>
