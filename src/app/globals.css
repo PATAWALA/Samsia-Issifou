@@ -182,3 +182,17 @@ h1 em {
     padding-top: 24px;
   }
 }
+
+/* Mobile : la photo d'abord, le texte en dessous */
+@media (max-width: 860px) {
+  .scene {
+    align-content: start;
+    gap: 32px;
+    padding-top: 16px;
+    padding-bottom: 48px;
+  }
+
+  .affiche {
+    order: -1;
+  }
+}
