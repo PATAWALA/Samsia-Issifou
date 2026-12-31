@@ -1,14 +1,9 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Anton, Inter } from "next/font/google";
 import { profil } from "./profil";
 import "./globals.css";
 
-const titre = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  style: ["normal", "italic"],
-  variable: "--titre",
-});
+const titre = Anton({ subsets: ["latin"], weight: "400", variable: "--titre" });
 const texte = Inter({ subsets: ["latin"], variable: "--texte" });
 
 const nomComplet = `${profil.prenom} ${profil.nom}`.trim();

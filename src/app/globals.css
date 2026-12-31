@@ -44,23 +44,25 @@ body {
 }
 
 h1 {
-  font-family: var(--titre), serif;
+  font-family: var(--titre), sans-serif;
   font-weight: 400;
+  text-transform: uppercase;
   font-size: clamp(3.4rem, 7vw, 6.5rem);
-  line-height: 0.95;
+  line-height: 1.08;
   margin: 20px 0 28px;
 }
 
 h1 em {
   display: block;
+  font-style: normal;
+  color: var(--or);
 }
 
 .accroche {
-  font-family: var(--titre), serif;
-  font-style: italic;
-  font-size: clamp(1.4rem, 2.2vw, 2rem);
-  line-height: 1.3;
-  max-width: 26ch;
+  font-weight: 600;
+  font-size: clamp(1.15rem, 1.7vw, 1.4rem);
+  line-height: 1.45;
+  max-width: 30ch;
 }
 
 .presentation {
@@ -114,34 +116,24 @@ h1 em {
 
 .mot {
   position: absolute;
-  inset: 4% 0 auto;
+  inset: 8% 0 auto;
   text-align: center;
-  font-family: var(--titre), serif;
-  font-weight: 500;
-  font-size: 29cqw;
-  line-height: 1;
+  font-family: var(--titre), sans-serif;
+  font-size: 33cqw;
+  line-height: 1.1;
   text-transform: uppercase;
 }
 
+/* portrait-carre.png est un carré : toute la largeur, posé en bas */
 .portrait {
   position: absolute;
-  inset: 12% 0 0;
+  inset: auto 0 0;
+  aspect-ratio: 1;
 }
 
 .portrait img {
   object-fit: contain;
   object-position: bottom;
-}
-
-/* Aperçu avec la photo non détourée */
-.portrait.provisoire {
-  inset: 24% 14% 0;
-}
-
-.portrait.provisoire img {
-  object-fit: cover;
-  object-position: center 40%;
-  border-radius: 999px 999px 0 0;
 }
 
 /* Ordinateur : texte et photo côte à côte */
@@ -169,5 +161,24 @@ h1 em {
   * {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+/* Ordinateur : toute la section tient dans la hauteur de l'écran */
+@media (min-width: 861px) {
+  .affiche {
+    max-width: min(560px, calc((100svh - 40px) * 0.8));
+  }
+
+  h1 {
+    font-size: min(7vw, 13svh, 6.5rem);
+  }
+
+  .propos {
+    padding-bottom: 24px;
+  }
+
+  .scene {
+    padding-top: 24px;
   }
 }

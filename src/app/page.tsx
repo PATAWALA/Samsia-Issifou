@@ -1,12 +1,7 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import Image from "next/image";
 import { profil } from "./profil";
 
 export default function Accueil() {
-  // La photo détourée se place dans public/portrait.png
-  const aUnePhoto = existsSync(join(process.cwd(), "public", "portrait.png"));
-
   return (
     <main className="scene">
       <div className="propos">
@@ -33,10 +28,9 @@ export default function Accueil() {
         <p className="mot" aria-hidden="true">
           {profil.prenom}
         </p>
-        <div className={aUnePhoto ? "portrait" : "portrait provisoire"}>
+        <div className="portrait">
           <Image
-            // Photo d'origine tant que portrait.png n'existe pas
-            src={aUnePhoto ? "/portrait.png" : "/857775334_122099979135520249_5066954591254872054_n.jpg"}
+            src="/portrait-carre.png"
             alt={`Portrait de ${profil.prenom} ${profil.nom}`}
             fill
             preload
