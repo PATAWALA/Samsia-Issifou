@@ -13,11 +13,11 @@ export default function Accueil() {
         <p className="presentation">{profil.presentation}</p>
         <a
           className="contact"
-          href={`https://wa.me/${profil.whatsapp}?text=${encodeURIComponent(`Bonjour ${profil.prenom}, `)}`}
+          href={`https://wa.me/${profil.whatsapp}?text=${encodeURIComponent(profil.messageWhatsapp)}`}
           target="_blank"
           rel="noopener noreferrer"
         >
-          Me contacter sur WhatsApp
+          Discuter de ma comptabilité
         </a>
         {profil.email && (
           <a className="contact" href={`mailto:${profil.email}`}>
